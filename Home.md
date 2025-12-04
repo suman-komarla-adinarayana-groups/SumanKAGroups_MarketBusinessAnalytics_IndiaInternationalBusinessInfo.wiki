@@ -1,5 +1,7 @@
 Welcome to the SumanKAGroups_MarketBusinessAnalytics_IndiaInternationalBusinessInfo wiki!
 
+https://github.com/suman-komarla-adinarayana-groups/SumanKAGroups_MarketBusinessAnalytics_IndiaInternationalBusinessInfo/blob/97d7ce2c6e607a9b211a6a49644985ecb89ac4af/SumanKomarlaAdinarayana_Groups_AITPA9662R_ArtificialIntelligenceMachineLearning.md
+
 
 Reference:-
 https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis
